@@ -11,8 +11,12 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Audiophile",
+  title: "Audiophile E-commerce Store",
   description: "Your one-stop shop for high-quality audio gear",
+  icons: {
+    icon: "/assets/earphone.png", // /public/icon.png
+    shortcut: "/assets/earphone.png", // /public/shortcut-icon.png
+  },
 };
 
 export default function RootLayout({
