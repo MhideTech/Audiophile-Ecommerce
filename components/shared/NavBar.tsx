@@ -16,7 +16,7 @@ const NavBar = ({ className = "" }: { className?: string }) => {
   return (
     <>
       <header
-        className={`bg-black h-[76px] flex items-center container-p justify-between border-b border-white/20 relative z-50 ${className}`}
+        className={`h-[76px] flex items-center container-p justify-between border-b border-white/20 relative z-50 ${className}`}
       >
         {/* Left side - Hamburger (mobile/tablet) */}
         <button
